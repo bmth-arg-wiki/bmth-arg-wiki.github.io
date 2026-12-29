@@ -108,7 +108,7 @@ where we can see Oli perform alongside several shadows.
 {% include content/info.html
 title="Going out of bounds"
 content="Currently you can only visit the aquarium by going out of bounds here. A gray block sticks out on the right 
-side of the stage that you can pass through. You can enter the aquarium from out of bounds through the small hallway.
+side of the stage that you can pass through. You can enter the aquarium from out of bounds through the small hallway."
 %}
 
 ### Third Area - Cinema & Stage, São Paulo L.I.V.E. Promotion Edition
