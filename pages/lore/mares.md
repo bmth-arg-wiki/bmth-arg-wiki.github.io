@@ -16,9 +16,30 @@ image: "https://raw.githubusercontent.com/bmth-arg-wiki/wiki-assets/main/lore/ma
 Mares are nightmarish shared hallucinations, often compared to sleep paralysis demons. We seem to occasionally 
 see these mares in the ARG, with several characters being confirmed to suffer from them. 
 
-Visions of mares were also discovered in [Ikaro Lauren](../characters/ren), who would draw the mares. He was not exposed 
-to the cult in the same way, suggesting that he may have inherited them or that the ability was cultivated somehow. 
+Visions of mares were also discovered in [Lyra Lauren](../characters/lyra), who would draw the mares. She was born 
+in [Arc/Hive's](../lore/archive) labs, not within the cult. She may have inherited them or given the ability somehow. 
 [Dr. Elias Mortem](../characters/elias-mortem) speculates that the mares may have an epigenetic factor.
+
+***
+
+## Appearances
+
+Mares are darkly colored creatures with long limbs. 
+
+They can be seen in different files and areas of the websites:
+
+- [Skys' diary](../website/skys-diary): features several mare drawings made by [Skys](../characters/skys)
+- [Project D.U.S.T. cover](../for-sof/project_dust): features mare drawings from [Lyra](../characters/lyra-lauren)
+- [The chapel incident video](../for-sof/chapel): features mares attacking the church
+- [The M8 VR Museum](../for-sof/museum): contains drawings of the mares from both Skys & Lyra, a 3D model 
+of a mare features in the aquarium area.
+- [The Unbeleevable series](unbeleevable) also features several depictions of the mares from music videos & files, confirming 
+some creatures depicted to be mares.
+
+The [Goxmog](../for-sof/goxmog) is also speculated to be a mare, but there is no official confirmation of this.
+
+The song [Teardrops (song))](../music/song-teardrops) also contains footage of a mare crawling over a sleeping Skys. 
+It is also speculated that the creatures featuring in [Kool-Aid](../music/song-koolaid) MV are also mares.
 
 ***
 

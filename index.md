@@ -38,15 +38,15 @@ information as much as possible and indicate whenever something is not confirmed
 
 {% include content/info.html
 title="Latest updates"
-content="Last update on 24-10-2026. We've been hard at work to bring you Unbeleevable 4, the new artifact 
-videos and the last two pages of Skys' diary. The website overhaul has also been documented. Please enjoy the new 
-update!"
+content="Last update on 29-12-2026. Most recent new releases are Unbeleevable 4, the new artifact 
+videos and the last two pages of Skys' diary. A mare was discovered in the museum and has now been 
+documented too."
 %}
 
 The wiki has grown to over 100+ pages, growing regularly with updates from [our small team](pages/about). 
 These are the newest (or most recently expanded) pages on our wiki!
 
-{% assign page_links = '/pages/lore/unbeleevable, /pages/website/artifacts, /pages/for-sof/unbeleevable4, /pages/website/skys-diary, /pages/characters/feya, /pages/characters/angel, /pages/music/song-die4u, /pages/lore/october-massacre, /pages/lore/story-recap, /pages/lore/church' | split: ", " %}
+{% assign page_links = '/pages/for-sof/museum, /pages/lore/unbeleevable, /pages/website/artifacts, /pages/for-sof/unbeleevable4, /pages/website/skys-diary, /pages/characters/angel, /pages/lore/october-massacre, /pages/lore/story-recap, /pages/lore/church' | split: ", " %}
 {% include page-card-gallery.html links=page_links %}
 
 ***

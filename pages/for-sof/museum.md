@@ -3,7 +3,7 @@ title: "M8's VR Museum"
 description: "A virtual museum (with a cinema and an aquarium) where M8 can find several items related to Skys 
 and the Survival Horror album cover ritual."
 categories: ["for-sof"]
-tags: ["bmth", "arg", "museum", "m8", "multidimensional navigator 8", "starjammers", "skys", "kingslayer", "nex gen", "archive", 
+tags: ["bmth", "arg", "museum", "m8", "multidimensional navigator 8", "mares", "starjammers", "skys", "kingslayer", "nex gen", "archive", 
 "sof", "ritual", "sao paulo", "cathedral", "dolphin", "golden tree", "statue", "cinema", "aquarium"]
 image: "https://raw.githubusercontent.com/bmth-arg-wiki/wiki-assets/main/files/museum/locks-300x300.png"
 previous: "for-sof/survival-horror-anniversary"
@@ -22,8 +22,8 @@ The contents of the main area have been shuffled around throughout the versions.
 %}
 
 M8's VR museum was originally released on the 30th of November 2025, hidden behind the lock-picking puzzle. 
-This puzzle was previously hiding [Skys' diary](skys-diary), 
-which was moved to its own section of the [website](../website/website) as a result. 
+This puzzle was previously hiding [Skys' diary](skys-diary), which was moved to its own section of the 
+[website](../website/website) as a result. 
 
 ***
 
@@ -35,7 +35,7 @@ First, we need to get into the museum. Open the lock-picking puzzle from Sof's i
 2. Push the big lock until it spins with the second tool (big one)
 3. Push the five smallest locks one by one until they spin on the right with the third tool (smallest one)
 
-Note: you have to be gentle.
+Note: you have to be gentle. If you get frustrated, just wait until M8 offers to help you!
 
 After completing the lock-picking puzzle, you will have access to the museum. 
 Clicking the lift in the back left corner activates a password pop-up.
@@ -72,6 +72,7 @@ can be found in the real world.
 - **Handroanthus Albus (Ipê)**: a tree with golden leaves, also inspired by a real-life species.
 
 ### Second Area - Forest
+
 Although it looks like we used an elevator, we actually step outside into a wooded area. There are some smaller golden trees, 
 many barren trees and a larger golden tree ahead. Past the golden tree we find a ghost - or hologram-like appearance of 
 [Selene](../characters/selene), with the lo-fi track canyoufeelmy<3.tmpx playing as we get closer. 
@@ -93,14 +94,22 @@ You can now go through the new mysterious portal door, which is a short hallway 
 
 The cinema contains a screen with red patterns, with Oli performing in the middle. In the back row, several characters 
 are visible: [Scott](../characters/scott), [Selene](../characters/selene), [M8](../m8), [Ren](../characters/ren), 
-[Strassman](../characters/strassman), and [Dallus Lauren](../characters/dallus-lauren). If you sit in the front row 
-to the left, you will now see DCPHR-2 flashing, with the code `153hg`. This was part of the cipher for the last tab of 
-[Victor Carmine's interview](carmine_interview), although this cipher was already cracked by the time of release. 
-If you go between the seats to pick up the M8 key card, it will make Oli disappear from the cinema screen.
+[Strassman](../characters/strassman), and [Dallus Lauren](../characters/dallus-lauren). When turning around, you can also see [E.V.E.](../characters/eve). 
 
+If you sit in the front row to the left, you will now see DCPHR-2 flashing, with the code `153hg`. This was 
+part of the cipher for the last tab of [Victor Carmine's interview](carmine_interview), although this cipher was already cracked by 
+the time of release. 
+
+If you go between the seats to pick up the M8 key card, a sound will let you know something is unlocked.
 With the M8 key card found, you will now be able to enter through the gates in front of the stage on the left and pass 
 through the middle of the screen. It'll set you on a path which will allow you to travel to the stage, 
-where we can see Oli perform.
+where we can see Oli perform alongside several shadows.
+
+{% include content/info.html
+title="Going out of bounds"
+content="Currently you can only visit the aquarium by going out of bounds here. A gray block sticks out on the right 
+side of the stage that you can pass through. You can enter the aquarium from out of bounds through the small hallway.
+%}
 
 ### Third Area - Cinema & Stage, São Paulo L.I.V.E. Promotion Edition
 
@@ -118,14 +127,21 @@ before loading a YouTube player with the first minutes of the show (mainly [DArk
 
 ### Fourth Area - Aquarium
 
-The aquarium was added on April 13th 2026, the same day the re-recording of Count Your Blessings was announced. 
-To access it, you just need to turn 180 degrees upon entering the museum, then head right through the blue portal door. 
+The aquarium was added on April 13th 2026, the same day the re-recording of Count Your Blessings was announced. It was 
+available for a while on the website, but the blue portal entrance to it has been removed at the time of writing. 
+The area itself is still functional and exists, but can only be accessed by going out of bounds.
+
 You will find yourself in a pretty dilapidated room, with a young girl staring at the fish in the main tank. 
-If M8 turns her back to her then turns back around, the girl will have been replaced by a drawing. 
-This young girl is very probably Lyra ([Dallus Lauren's](../characters/dallus-lauren) daughter), 
-as the drawing that replaces her is the same one she holds in the [in the dark](../music/amo-in-the-dark) music video.
+If M8 turns her back to her then turns back around, the girl will have been replaced by a drawing of a [mare](../lore/mares). 
+This young girl is very probably [Lyra](../characters/lyra-lauren) ([Dallus Lauren's](../characters/dallus-lauren) daughter), as the drawing 
+that replaces her is the same one she holds in the [in the dark](../music/amo-in-the-dark) music video.
 
 ![Lyra's mare drawing](https://raw.githubusercontent.com/bmth-arg-wiki/wiki-assets/main/files/museum/lyra-inthedark-drawing.png)
+
+Now walk over the drawing the girl dropped and head back to the aquarium entrance. You will hear a thump noise when 
+done correctly. Walk back into the aquarium to the tank with caution tape on it to now find a mare inside the tank. 
+The mare itself is swaying lightly, but don't worry about getting jumpscared. Nothing else happens after this as far 
+as we are aware.
 
 ***
 
@@ -152,7 +168,8 @@ The updated version of the cinema to promote the theaters showings of the São P
 
 ### Version 4.0 - Aquarium
 
-Captures from the new aquarium area, released on 13-04-2026.
+Captures from the new aquarium area, released on 13-04-2026. This section is no longer available through normal means 
+and can only be reached by going out of bounds.
 
 {% include gallery-nav.html folder="files/museum/gallery4" %}
 
@@ -162,18 +179,20 @@ Captures from the new aquarium area, released on 13-04-2026.
 
 Related files:
 
+- [Skys' scrapbook/diary](../website/skys-diary)
 - [Skys & the Starjammers Poster](skystarjammers)
+- [Declassified Project D.U.S.T](project_dust)
 - [The Science Study Newspaper](thesciencestudy)
 - [Carmine Interview](carmine_interview) (through clues)
 - [Unbeleevable Episode 1](unbeleevable)
 - [Unbeleevable Episode 2](unbeleevable2)
 - [Unbeleevable Episode 3](unbeleevable3)
-- [Declassified Project D.U.S.T](project_dust)
 
 Related characters:
 
 - [Skys](../characters/skys)
 - [Selene](../characters/selene)
+- [Eve](../characters/eve) (can be seen in cinema area)
 - [Sof](../characters/sof)
 - [M8](../m8)
 - [Ikaro Lauren (Ren)](../characters/ren)
@@ -189,6 +208,7 @@ Related lore:
 
 Related music:
 
+- [in the dark](../music/amo-in-the-dark)
 - [POST HUMAN: SURVIVAL HORROR](../music/ph-survival-horror)
 - [POST HUMAN: NeX GEn](../music/ph-nex-gen)
 - [Lo-files](../music/lofiles)
